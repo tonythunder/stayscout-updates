@@ -1,6 +1,6 @@
 {
-  "version": "2.2.13",
-  "url": "https://raw.githubusercontent.com/tonythunder/stayscout-updates/main/scout-2.2.13.zip",
-  "sha256": "d00c493a798817ec20d7728d9ff9812088a35582ec927a3446a2faba2bdc9b8d",
-  "signature": "O/Iw0+g+xt1MZ14eHxMtEIw4Xs//Ssmqq1CjdJ7v0UcM7UCGCFTBrHy5D5CRjzwvU9TvcbO4wcC1eUHK3jHmCg=="
+  "version": "2.2.15",
+  "url": "https://raw.githubusercontent.com/tonythunder/stayscout-updates/main/scout-2.2.15.zip",
+  "sha256": "cbc3e71d62e47280972949ae4d689bb911f6c5d405b403949f6a244fbe0abef6",
+  "signature": "NzhzOgGgAQbg/LThqU5/2gb/3pmPf9Kqxgnf+UAyfrSN3QaeEoRxnL92mtjTCMMxviALaJUnyOskHEo+3+N6AQ=="
 }
