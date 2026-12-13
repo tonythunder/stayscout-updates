@@ -1,5 +1,6 @@
 {
-  "version": "2.2.8",
-  "package_url": "",
-  "sha256": ""
+  "version": "2.2.13",
+  "url": "https://raw.githubusercontent.com/tonythunder/stayscout-updates/main/scout-2.2.13.zip",
+  "sha256": "d00c493a798817ec20d7728d9ff9812088a35582ec927a3446a2faba2bdc9b8d",
+  "signature": "O/Iw0+g+xt1MZ14eHxMtEIw4Xs//Ssmqq1CjdJ7v0UcM7UCGCFTBrHy5D5CRjzwvU9TvcbO4wcC1eUHK3jHmCg=="
 }
